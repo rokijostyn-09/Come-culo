@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mi mensaje </title>
+
+<style>
+body{
+    background-color:#ffe6f0;
+    text-align:center;
+    font-family: Arial, sans-serif;
+    padding:50px;
+    position:relative; /* importante */
+    min-height:100vh;
+}
+
+p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:15px;
+}
+
+#si{
+    background-color:#ff4d88;
+    color:white;
+}
+
+#no{
+    background-color:#999;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h2>u</h2>
+
+<p>
+come culo</p>
+<h2>¿abres este mesnaje? </h2>
+
+<button id="si">Sí
+</button>
+<button id="no">No 🙈</button>
+
+<script>
+const botonSi = document.getElementById("si");
+const botonNo = document.getElementById("no");
+
+// Evento del botón Sí
+botonSi.addEventListener("click", function(){
+    window.location.href = "beso.html";
+});
+
+// Evento del botón No
+botonNo.addEventListener("mouseover", function(){
+
+    const anchoVentana = window.innerWidth;
+    const altoVentana = window.innerHeight;
+
+    const anchoBoton = botonNo.offsetWidth;
+    const altoBoton = botonNo.offsetHeight;
+
+    const x = Math.random() * (anchoVentana - anchoBoton);
+    const y = Math.random() * (altoVentana - altoBoton);
+
+    botonNo.style.left = x + "px";
+    botonNo.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
